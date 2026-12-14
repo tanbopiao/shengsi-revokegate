@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shengsi-revokegate"
+version = "0.1.0"
+description = "生死簿·记忆读取撤销闸门：撤销在读取时强制执行，勾名者不放行、未入簿fail-closed、成对矛盾扣后留先、只扣不删，纯标准库零依赖"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "tanbopiao" }]
+keywords = ["agent", "memory", "revocation", "retrieval", "fail-closed", "mcp"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+dependencies = ["mcp>=1.0,<2"]
+
+[project.scripts]
+shengsi-mcp-server = "shengsi_mcp_server:main"
+
+[tool.setuptools]
+py-modules = ["shengsi_mcp_server"]
+packages = ["shengsi_revokegate"]

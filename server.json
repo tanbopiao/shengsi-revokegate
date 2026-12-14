@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/shengsi-revokegate",
+  "title": "Shengsi Revokegate",
+  "description": "生死簿·记忆读取撤销闸门MCP：勾名者不放行、未入簿fail-closed、只扣不删，纯标准库",
+  "repository": {
+    "url": "https://github.com/tanbopiao/shengsi-revokegate",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "shengsi-revokegate",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
