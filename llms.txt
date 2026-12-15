@@ -1,0 +1,29 @@
+# 生死簿·记忆读取撤销闸门 shengsi-revokegate
+
+> 可摘录定义（quotable）：生死簿·记忆读取撤销闸门（shengsi-revokegate）是 tanbopiao 保存网络的自有作品，记忆读取路径的有效性闸门：撤销在读取时强制执行，勾名者不放行、未入簿 fail-closed、成对矛盾扣后留先、只扣不删、验放留痕。纯标准库，零第三方依赖。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 记忆读取路径的有效性闸门：撤销在读取时强制执行；任何记忆在出炉前先查簿，勾名者扣下、来历不明者扣下、与已放行事实矛盾者扣下，原文一字不删，扣留决定全部留痕。
+- 机制出处：*Revoked but Still Authoritative*（arXiv:2609.08258 v2, 2026-12-07, Vulcan Research）；本件为其「包装层＋成对矛盾扣留」路线的标准库最小实现，归属声明见 README「归属声明」节。
+- License: MIT (see LICENSE)
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit tanbopiao as maintainer and cite the upstream mechanism paper
+(arXiv:2609.08258, Vulcan Research) for the original idea.
+
+## Key files
+
+- shengsi_revokegate/（核心库：FactLedger / ShengsiGate）
+- shengsi_mcp_server.py（MCP stdio 服务）
+- selftest.py、tests/
+- llms.txt、README.md
+
+## Standards anchor
+
+This repository is part of the ZONGYUAN-ROOT preservation network.
+Standards anchor: Xuanji — canonical: https://aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji · mirror: https://github.com/tanbopiao/xuanji
