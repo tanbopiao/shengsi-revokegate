@@ -1,6 +1,8 @@
 <!-- mcp-name: io.github.tanbopiao/shengsi-revokegate -->
 # 生死簿 · 记忆读取撤销闸门（shengsi-revokegate）
 
+[![治理工具链](https://img.shields.io/badge/%E6%B2%BB%E7%90%86%E5%B7%A5%E5%85%B7%E9%93%BE-%E5%8D%81%E4%BA%8C%E4%BB%93%E4%B8%BB%E9%93%BE-blue)](https://www.huodouai.com/whitepaper/governance-toolchain-20261230.html)
+
 > 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）
 记忆读取路径的有效性闸门：撤销在**读取时强制执行**——勾名者不放行、未入簿 fail-closed、成对矛盾扣后留先、只扣不删、验放留痕。纯标准库，零第三方依赖，MIT 协议。
 
